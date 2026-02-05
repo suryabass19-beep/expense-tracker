@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Expense Summary</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="card">
+
+    <h1>Expense Summary</h1>
+
+    <div id="total"></div>
+    <div id="expenses"></div>
+
+    <button type="button" onclick="location.href='index.html'">
+      Add More
+    </button>
+
+  </div>
+</div>
+
+<script src="javascript.js"></script>
+
+<script>
+  // Clear old expenses when summary opens
+  localStorage.removeItem("expenses");
+
+  // Load fresh summary
+  loadSummary();
+</script>
+
+</body>
+</html>

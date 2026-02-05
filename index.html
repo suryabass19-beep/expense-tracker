@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="card">
+
+    <h1>Expense Tracker</h1>
+
+    <input type="number" id="amount" placeholder="Amount">
+
+    <select id="category">
+      <option value="">Choose Category</option>
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Bills</option>
+      <option>Petrol</option>
+      <option>Shopping</option>
+      <option>Medical</option>
+      <option>Entertainment</option>
+      <option>Education</option>
+    </select>
+
+    <input type="date" id="date">
+
+    <button type="button" onclick="addExpense()">Add Expense</button>
+
+    <button type="button" onclick="location.href='summary.html'">
+      View Summary
+    </button>
+
+  </div>
+</div>
+
+<script src="javascript.js"></script>
+</body>
+</html>
